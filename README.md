@@ -1,3 +1,24 @@
+# Smart Recruitment System
+
+A web-based recruitment platform that helps recruiters manage the hiring process in one place: posting jobs, tracking candidates and resumes, shortlisting, scheduling interviews, and sending automated shortlist or rejection emails.
+
+## Features
+
+- User registration and login
+- Dashboard with a recruitment overview
+- Job management
+- Candidate and resume management
+- Shortlisted candidates view
+- Interview tracking
+- Automated emails to candidates: a shortlisted candidate receives an assessment link, and a rejected candidate receives a status update
+
+## Tech Stack
+
+- **Frontend:** React, Vite, CSS, Lucide React icons
+- **Backend:** Node.js, Express.js
+- **Email:** Nodemailer (Gmail SMTP)
+- **Other:** dotenv, CORS
+
 ## Project Structure
 
 ```
